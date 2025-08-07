@@ -1,0 +1,70 @@
+/* order-confirmation.css */
+
+body {
+    font-family: 'Playfair Display', serif;
+    background: #e2e1e1;
+    margin: 0;
+    padding: 0;
+    color: #1e5244;
+}
+
+.header {
+    background: linear-gradient(to right, #fefefe, #e6f4ea);
+    text-align: center;
+    padding: 40px 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+    color: #1e5244;
+}
+
+.header p {
+    font-size: 1rem;
+    color: #e9c46a;
+    margin-top: 0;
+}
+
+.confirmation-box {
+    max-width: 600px;
+    background:  #a4d6cc;
+    margin: 40px auto;
+    padding: 30px;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+
+.confirmation-box h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    color: #2c7264;
+    margin-bottom: 15px;
+}
+
+.confirmation-box p {
+    font-size: 1.1rem;
+    color: #1e5244;
+    line-height: 1.6;
+}
+
+.back-to-shop {
+    display: inline-flex;
+    align-items: center;
+    font-weight: bold;
+    color: #2c8880;
+    text-decoration: none;
+    margin-top: 20px;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+.back-to-shop i {
+    margin-right: 8px;
+    font-size: 1rem;
+}
+

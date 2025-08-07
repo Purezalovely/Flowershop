@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap');
+
+.back-link i {
+    margin-right: 15px;
+    font-size: 24px; /* Increase size here (default is around 16px) */
+    vertical-align: middle;
+}
+
+.back-link:hover {
+    color: #f4a261;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: #333;
+    padding: 50px;
+    display: flex-end;
+    justify-content: flex-start;
+    position: flex-start;
+    top: 0;
+    right: 0;
+    width: 100%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    z-index: 1000;
+  }
+  
+  .nav-right {
+    display: flex;
+    align-items: right;
+    gap: 20px;
+  }
+  
+  .nav-search {
+    padding: 10px 15px;
+    font-size: 30px;
+    border: none;
+    border-radius: 6px;
+    width: 250px;
+  }
+  
+  .nav-link {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    padding: 10px 15px;
+    transition: background 0.3s;
+  }
+  
+  .nav-link:hover {
+    background-color: #555;
+    border-radius: 6px;
+  }
+
+
+/* General Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #97c5c0;
+    color: #333;
+    line-height: 1.6;
+    padding: 0;
+    margin: 0;
+}
+/* Responsive Design */
+@media (max-width: 768px) {
+    .product-container {
+        flex-direction: column;
+    }
+    
+    .product-details {
+        border-left: none;
+        border-top: 1px solid #eee;
+    }
+    
+    .action-buttons {
+        flex-direction: column;
+    }
+}
+
